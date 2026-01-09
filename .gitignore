@@ -1,0 +1,4 @@
+# Ignore relative paths
+/.gitignore
+../Pipfile
+../Pipfile.lock
